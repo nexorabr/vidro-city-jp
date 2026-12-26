@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Vidro City | Vidraçaria em João Pessoa</title>
+<meta name="description" content="Box, janelas de correr, portas de alumínio e guarda-corpo de vidro em João Pessoa. Peça seu orçamento no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..100,600..900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--g:#17191b;--g2:#232629;--c:#8d9094;--p:#ecebe7;--l:#c9e265;--t:#17191b;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 Outfit,system-ui,sans-serif;background:var(--p);color:var(--t);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Anybody,sans-serif;font-stretch:80%;font-weight:800;text-transform:uppercase;line-height:.98;letter-spacing:.005em}
+h2{font-size:clamp(38px,9vw,76px)}
+section{padding:72px var(--pad)}
+.w{max-width:1180px;margin:0 auto}
+.dark{background:var(--g);color:var(--p)}
+.tag{font:600 13px Outfit;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px;display:flex;gap:10px;align-items:center}
+.tag::before{content:"";width:28px;height:3px;background:currentColor}
+.dark .tag{color:var(--l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;font:600 17px Outfit;text-decoration:none;border-radius:2px;background:var(--l);color:var(--g)}
+.btn.o{background:transparent;color:var(--p);border:2px solid var(--c)}
+.btn.d{background:var(--g);color:var(--p)}
+nav{position:sticky;top:0;z-index:20;background:var(--g);color:var(--p);display:flex;justify-content:space-between;align-items:center;padding:10px var(--pad);border-bottom:1px solid #2f3336}
+nav b{font:800 22px Anybody;font-stretch:80%;text-transform:uppercase}nav b i{font-style:normal;color:var(--l)}
+nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+/* topo */
+.top{padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.top .pic{aspect-ratio:4/4.6;overflow:hidden;background:#000}.top .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.top .tx{padding:40px var(--pad) 56px}
+.top h1{font-size:clamp(46px,13vw,104px);margin-bottom:20px}.top h1 em{font-style:normal;color:var(--l)}
+.top p.s{font-size:19px;max-width:520px;color:#d4d3cf;margin-bottom:28px}
+.bt{display:flex;flex-direction:column;gap:12px;max-width:380px}
+.nota{display:flex;gap:14px;align-items:center;margin-top:30px;padding-top:22px;border-top:1px solid #34383b}
+.nota strong{font:800 56px/1 Anybody;font-stretch:80%;color:var(--l)}.nota span{font-size:15px;color:#c2c1bd}
+/* faixa */
+.faixa{background:var(--l);color:var(--g);padding:28px var(--pad)}
+.faixa .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:center}
+.faixa b{display:block;font:800 clamp(30px,8vw,56px)/1 Anybody;font-stretch:80%}.faixa span{font-size:13px;font-weight:500;line-height:1.25;display:block;margin-top:4px}
+/* serviços */
+.sv{display:grid;gap:56px;margin-top:44px}
+.it{display:grid;gap:18px;min-width:0}
+.it .pic{aspect-ratio:4/4.4;overflow:hidden;background:var(--g)}.it .pic img{width:100%;height:100%;object-fit:cover}
+.it .n{font:800 15px Anybody;letter-spacing:.1em;color:#55595d}
+.it h3{font-size:clamp(34px,8vw,48px);margin:2px 0 10px}.it p{max-width:480px}
+.it a.l{display:inline-block;margin-top:14px;font-weight:600;border-bottom:3px solid var(--g);text-decoration:none;padding-bottom:2px}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:36px}
+.gal .pic{overflow:hidden;aspect-ratio:1/1.1;background:#000}.gal .pic img{width:100%;height:100%;object-fit:cover}
+.gal .pic:nth-child(1),.gal .pic:nth-child(6){grid-column:1/-1;aspect-ratio:16/10}
+/* passos */
+.ps{display:grid;gap:0;margin-top:40px}
+.ps div{display:grid;grid-template-columns:78px minmax(0,1fr);gap:16px;padding:30px 0;border-top:1px solid #3a3e42}
+.ps b{font:800 64px/1 Anybody;font-stretch:80%;color:var(--l)}.ps h3{font-size:30px;margin-bottom:6px}.ps p{color:#c9c8c4}
+/* avaliações */
+.rv{display:grid;gap:16px;margin-top:36px}
+.rv blockquote{background:#fff;padding:28px 24px;border-left:6px solid var(--g);min-width:0}
+.rv q{quotes:none;display:block;font-size:17px;margin-bottom:16px}.rv cite{font-style:normal;font-weight:600;font-size:15px}.rv small{display:block;color:#55595d;font-size:14px;margin-top:2px}
+.st{letter-spacing:.12em;margin-bottom:12px;font-size:18px}
+/* pedido */
+.pd{background:var(--g2);color:var(--p)}
+[data-pedido]{margin-top:34px;display:grid;gap:18px;max-width:640px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+[data-pedido] legend{font:600 16px Outfit;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){background:var(--g);border:2px solid #3b3f43;padding:12px 14px;display:flex;align-items:center;font-weight:500;line-height:1.2;color:var(--p)}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--l);border-color:var(--l);color:var(--g)}
+[data-pedido] label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+[data-pedido] input[type=text]{background:var(--g);border:2px solid #3b3f43;color:var(--p);padding:0 14px;font-family:Outfit;margin-top:8px;border-radius:0}
+[data-pedido] [data-msg]{background:var(--g);padding:16px;border-left:4px solid var(--l);color:#d4d3cf;font-size:16px}
+/* dúvidas */
+details{border-top:2px solid var(--g)}details:last-of-type{border-bottom:2px solid var(--g)}
+summary{font:700 20px Outfit;padding:14px 0}details p{padding:0 0 20px;max-width:620px}
+/* local */
+.hr{display:grid;gap:8px;margin-top:28px;max-width:420px}.hr div{display:flex;justify-content:space-between;border-bottom:1px solid #3a3e42;padding:10px 0}
+.hr span:last-child{color:var(--l);font-weight:600}
+.loc{display:grid;gap:36px}
+.end{font-size:20px;margin-top:22px}
+footer{background:#0e0f10;color:#9a9a97;padding:28px var(--pad) 120px;font-size:14px}
+.fx{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transform:translateY(190%);transition:transform .3s}
+.fx.on{transform:none}.fx .btn{width:100%;box-shadow:0 6px 22px #0007}
+@media(min-width:900px){
+ section{padding:112px 48px}
+ .top{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:calc(100vh - 62px);max-height:900px}
+ .top .tx{order:-1;padding:64px 56px 64px max(48px,calc((100vw - 1180px)/2));display:flex;flex-direction:column;justify-content:center}
+ .top .pic{aspect-ratio:auto;height:100%}
+ .sv{gap:96px}.it{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}.it:nth-child(even) .pic{order:2}.it .pic{aspect-ratio:4/3.6}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .pic:nth-child(1),.gal .pic:nth-child(6){grid-column:span 2;aspect-ratio:auto}.gal .pic{aspect-ratio:auto;height:340px}
+ .ps{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}.ps div{grid-template-columns:1fr;border-top:2px solid var(--l)}
+ .rv{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .loc{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bt{flex-direction:row;max-width:none}.fx{display:none}footer{padding-bottom:28px}
+}
+</style></head><body>
+<nav><b>Vidro<i>City</i></b><a class="btn" data-btn data-botao-topo href="https://wa.me/5583998280717?text=Oi%2C%20Vidro%20City!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a></nav>
+
+<section class="top dark">
+ <div class="tx"><div class="tag" data-abre="0">Vidraçaria · Varadouro, João Pessoa</div>
+ <h1 data-abre="1">Vidro e alumínio <em>instalados</em> em João Pessoa</h1>
+ <p class="s" data-abre="2">Box, janelas e portas de correr, portas de alumínio e guarda-corpo de vidro. Mande a medida ou uma foto e peça seu orçamento pelo WhatsApp.</p>
+ <div class="bt" data-abre="3" data-cta-topo><a class="btn" data-btn href="https://wa.me/5583998280717?text=Oi%2C%20Vidro%20City!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a><a class="btn o" data-btn href="#servicos">Ver serviços</a></div>
+ <div class="nota" data-abre="4"><strong>4,9</strong><span>nota no Google<br>116 avaliações de clientes</span></div></div>
+ <div class="pic" data-entra="foto"><div class="pic"><img src="img/hero.jpg" width="900" height="1200" alt="Porta de vidro de correr com perfil preto instalada em sala"></div></div>
+</section>
+
+<div class="faixa"><div class="w"><div><b>4,9</b><span>nota no Google</span></div><div><b>116</b><span>avaliações reais</span></div><div><b>5</b><span>serviços em vidro e alumínio</span></div></div></div>
+
+<section id="servicos"><div class="w"><div class="tag">Serviços</div><h2>O que a Vidro City instala</h2>
+<div class="sv">
+ <article class="it" data-entra="foto"><div class="pic"><img src="img/box.jpg" width="720" height="960" alt="Box de banheiro em vidro com perfil preto" loading="lazy"></div><div><div class="n">01</div><h3>Box de banheiro</h3><p>Box de vidro com perfil preto, instalado no seu banheiro, na medida do espaço.</p><a class="l" data-btn href="https://wa.me/5583998280717?text=Oi%2C%20Vidro%20City!%20Quero%20or%C3%A7amento%20de%20box%20de%20banheiro." target="_blank" rel="noopener">Orçar box</a></div></article>
+ <article class="it" data-entra="foto"><div class="pic"><img src="img/janela.jpg" width="768" height="640" alt="Porta de vidro de correr com perfil preto dando para a varanda" loading="lazy"></div><div><div class="n">02</div><h3>Janelas e portas de correr</h3><p>Janelas de correr, pivotantes e portas de vidro para varanda, sala e quarto, com perfil de alumínio.</p><a class="l" data-btn href="https://wa.me/5583998280717?text=Oi%2C%20Vidro%20City!%20Quero%20or%C3%A7amento%20de%20janelas%20ou%20portas%20de%20correr." target="_blank" rel="noopener">Orçar janelas</a></div></article>
+ <article class="it" data-entra="foto"><div class="pic"><img src="img/guarda.jpg" width="1200" height="675" alt="Guarda-corpo de vidro em sacada" loading="lazy"></div><div><div class="n">03</div><h3>Guarda-corpo de vidro</h3><p>Fechamento de sacada e guarda-corpo em vidro com perfil escuro.</p><a class="l" data-btn href="https://wa.me/5583998280717?text=Oi%2C%20Vidro%20City!%20Quero%20or%C3%A7amento%20de%20guarda-corpo." target="_blank" rel="noopener">Orçar guarda-corpo</a></div></article>
+ <article class="it" data-entra="foto"><div class="pic"><img src="img/porta.jpg" width="810" height="1040" alt="Porta de alumínio branca com frisos horizontais" loading="lazy"></div><div><div class="n">04</div><h3>Portas de alumínio</h3><p>Porta de alumínio branca com frisos, para área de serviço, lavanderia e entradas.</p><a class="l" data-btn href="https://wa.me/5583998280717?text=Oi%2C%20Vidro%20City!%20Quero%20or%C3%A7amento%20de%20porta%20de%20alum%C3%ADnio." target="_blank" rel="noopener">Orçar porta</a></div></article>
+ <article class="it" data-entra="foto"><div class="pic"><img src="img/cortina.jpg" width="770" height="669" alt="Painéis de vidro com perfil escuro" loading="lazy"></div><div><div class="n">05</div><h3>Cortina de vidro</h3><p>Cortina de vidro para varanda e sacada, trabalho elogiado por clientes no Google.</p><a class="l" data-btn href="https://wa.me/5583998280717?text=Oi%2C%20Vidro%20City!%20Quero%20or%C3%A7amento%20de%20cortina%20de%20vidro." target="_blank" rel="noopener">Orçar cortina</a></div></article>
+</div></div></section>
+
+<section class="dark"><div class="w"><div class="tag">Trabalhos feitos</div><h2>Vidro e perfil, de perto</h2>
+<div class="gal"><div class="pic"><img src="img/g1.jpg" width="960" height="704" alt="Box de vidro e perfil preto" loading="lazy"></div><div class="pic"><img src="img/g2.jpg" width="768" height="640" alt="Porta de vidro de correr" loading="lazy"></div><div class="pic"><img src="img/g3.jpg" width="900" height="800" alt="Porta de alumínio" loading="lazy"></div><div class="pic"><img src="img/g4.jpg" width="770" height="710" alt="Guarda-corpo de vidro" loading="lazy"></div><div class="pic"><img src="img/g5.jpg" width="720" height="640" alt="Box visto de cima" loading="lazy"></div><div class="pic"><img src="img/g6.jpg" width="960" height="576" alt="Piso e vão da porta de vidro" loading="lazy"></div></div></div></section>
+
+<section><div class="w"><div class="tag">Como funciona</div><h2>Pedir é simples</h2>
+<div class="ps" style="color:var(--t)"><div style="border-color:var(--g)"><b style="color:var(--g)">1</b><span><h3>Mande no WhatsApp</h3><p style="color:#444">Foto do local, a medida se tiver e o que você precisa.</p></span></div><div style="border-color:var(--g)"><b style="color:var(--g)">2</b><span><h3>Receba o orçamento</h3><p style="color:#444">A equipe responde com o valor do serviço.</p></span></div><div style="border-color:var(--g)"><b style="color:var(--g)">3</b><span><h3>Serviço feito</h3><p style="color:#444">Combinado o orçamento, a equipe vai até você instalar.</p></span></div></div></div></section>
+
+<section class="dark"><div class="w"><div class="tag">Avaliações</div><h2>Quem deu 5 estrelas</h2>
+<div class="rv" style="color:var(--t)">
+<blockquote><div class="st">★★★★★</div><q>Passando para dar os parabéns pelo serviço executado, pelos materiais utilizados e pelos profissionais que fizeram a colocação da cortina de vidro. Ficou TOP de VERDADE. Superou todas as nossas expectativas. Recomendo e indico a todos. Além do preço justo!!!</q><cite>Larissa S.<small>no Google</small></cite></blockquote>
+<blockquote><div class="st">★★★★★</div><q>Quando ele chegou de manhã para instalar as janelas no trabalho, ele disse que só iria embora quando terminasse, mesmo com a equipe dele reduzida. Resultado, fui embora a noite e ele continuou instalando. Retornei no outro dia de manhã e estava tudo pronto. Foram 6 janelas, além de um grande painel de vidro. Cumpre o que diz, cobra o melhor preço e atende bem. Indico, recomendo, aprovado!</q><cite>TH<small>no Google</small></cite></blockquote>
+<blockquote><div class="st">★★★★★</div><q>Empresa seria com preço justo, recomendo, fiz janelas de correr da varanda sala estar e da suíte com janelas de correr e pivotante para complementar e ajudar na ventilação e proteção das chuvas.
+Serviços realizados com cuidado e ótimo acabamento, pessoal atencioso e prazo dentro do razoável.
+Quando precisar novamente, com certeza vou contratar os serviços da Vidro City.</q><cite>Paulo J.<small>no Google</small></cite></blockquote>
+<blockquote><div class="st">★★★★★</div><q>A melhor  empresa de João Pessoa super indico preço  justo.</q><cite>Rayrlla H.<small>no Google</small></cite></blockquote>
+</div></div></section>
+
+<section class="pd" id="pedido"><div class="w"><div class="tag" style="color:var(--l)">Orçamento</div><h2>Monte o pedido de orçamento</h2>
+<form data-pedido="5583998280717" data-oi="Oi, Vidro City! Vim pelo site e quero orçamento de" data-verbo="pedir" data-vazio="um serviço" data-fim="Pode me passar um orçamento?">
+<fieldset><legend>O que você precisa?</legend>
+<label><input type="checkbox" value="box de banheiro">Box de banheiro</label>
+<label><input type="checkbox" value="janelas e portas de correr">Janelas e portas de correr</label>
+<label><input type="checkbox" value="guarda-corpo de vidro">Guarda-corpo de vidro</label>
+<label><input type="checkbox" value="porta de alumínio">Porta de alumínio</label>
+<label><input type="checkbox" value="cortina de vidro">Cortina de vidro</label></fieldset>
+<label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Bairro, medida aproximada">
+<p data-msg aria-live="polite">Oi, Vidro City! Vim pelo site e quero pedir um serviço. Pode me passar um orçamento?</p>
+<a class="btn" data-btn data-envia href="https://wa.me/5583998280717" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+
+<section><div class="w"><div class="tag">Dúvidas</div><h2 style="margin-bottom:34px">Antes de chamar</h2>
+<details><summary>Onde vocês atendem?</summary><p>A Vidro City fica no Varadouro, em João Pessoa (PB). Para saber se atende o seu bairro, pergunte no WhatsApp.</p></details>
+<details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (83) 99828-0717: use o formulário acima ou mande uma foto do local e o que você precisa.</p></details>
+<details><summary>Quanto custa?</summary><p>O valor depende do serviço e da medida. Peça o orçamento no WhatsApp.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>Segunda a sexta, das 8h às 17h. Sábado, das 8h às 12h. Domingo fechado.</p></details>
+<details><summary>Que serviços vocês fazem?</summary><p>Box de banheiro, janelas e portas de correr, guarda-corpo de vidro, portas de alumínio e cortina de vidro. Outro serviço em vidro? Pergunte no WhatsApp.</p></details></div></section>
+
+<section class="dark"><div class="w loc"><div><div class="tag">Horário</div><h2>Onde e quando</h2>
+<div class="hr"><div><span>Segunda a sexta</span><span>8h às 17h</span></div><div><span>Sábado</span><span>8h às 12h</span></div><div><span>Domingo</span><span>Fechado</span></div></div></div>
+<div><div class="tag">Endereço</div><p class="end">Rua General Lima Mindêlo<br>Varadouro, João Pessoa - PB<br>CEP 58010-560</p><p class="end" style="font-size:18px;color:#c2c1bd">WhatsApp (83) 99828-0717</p><div class="bt" style="margin-top:28px"><a class="btn" data-btn href="https://wa.me/5583998280717?text=Oi%2C%20Vidro%20City!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div></div></div></section>
+<footer>Vidro City · Vidraçaria em João Pessoa, PB</footer>
+<div class="fx" id="fx"><a class="btn" data-btn href="https://wa.me/5583998280717?text=Oi%2C%20Vidro%20City!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>var fx=document.getElementById('fx');addEventListener('scroll',function(){fx.classList.toggle('on',scrollY>700)},{passive:true});</script>
+<script src="kit.js" defer></script>
+</body></html>
